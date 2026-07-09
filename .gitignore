@@ -1,0 +1,20 @@
+# Media & data (regenerable / personal onboard footage) — code-only public repo
+frames/
+frames_shajing/
+out/
+data/
+scratch/
+*.mp4
+*.png
+*.jpg
+*.csv
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+
+# macOS / backups
+.DS_Store
+*.bak-auto
+params.json.bak-auto
